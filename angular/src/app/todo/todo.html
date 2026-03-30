@@ -1,0 +1,19 @@
+<div class="container mt-5">
+  <h2 class="mb-4">Yapılacaklar Listem</h2>
+
+  <div class="input-group mb-3">
+    <input 
+      type="text" 
+      class="form-control" 
+      [(ngModel)]="newTodoText" 
+      placeholder="Yeni bir görev yaz..."
+    >
+    <button class="btn btn-primary" (click)="create()">Ekle</button>
+  </div>
+
+  <ul class="list-group">
+    <li *ngFor="let item of todoItems" class="list-group-item d-flex justify-content-between">
+      {{ item.text }}
+    </li>
+  </ul>
+</div>

@@ -1,0 +1,23 @@
+<Solution>
+    <Configurations>
+        <Platform Name="Any CPU" />
+    </Configurations>
+    <Folder Name="/src/">
+        <Project Path="src/ToDoApp.Domain/ToDoApp.Domain.csproj" />
+        <Project Path="src/ToDoApp.Application/ToDoApp.Application.csproj" />
+        <Project Path="src/ToDoApp.EntityFrameworkCore/ToDoApp.EntityFrameworkCore.csproj" />
+        <Project Path="src/ToDoApp.Domain.Shared/ToDoApp.Domain.Shared.csproj" />
+        <Project Path="src/ToDoApp.Application.Contracts/ToDoApp.Application.Contracts.csproj" />
+        <Project Path="src/ToDoApp.HttpApi/ToDoApp.HttpApi.csproj" />
+        <Project Path="src/ToDoApp.HttpApi.Client/ToDoApp.HttpApi.Client.csproj" />
+        <Project Path="src/ToDoApp.DbMigrator/ToDoApp.DbMigrator.csproj" />
+        <Project Path="src/ToDoApp.HttpApi.Host/ToDoApp.HttpApi.Host.csproj" />
+    </Folder>
+    <Folder Name="/test/">
+        <Project Path="test/ToDoApp.Application.Tests/ToDoApp.Application.Tests.csproj" />
+        <Project Path="test/ToDoApp.EntityFrameworkCore.Tests/ToDoApp.EntityFrameworkCore.Tests.csproj" />
+        <Project Path="test/ToDoApp.TestBase/ToDoApp.TestBase.csproj" />
+        <Project Path="test/ToDoApp.Domain.Tests/ToDoApp.Domain.Tests.csproj" />
+        <Project Path="test/ToDoApp.HttpApi.Client.ConsoleTestApp/ToDoApp.HttpApi.Client.ConsoleTestApp.csproj" />
+    </Folder>
+</Solution>

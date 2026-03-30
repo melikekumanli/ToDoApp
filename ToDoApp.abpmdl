@@ -1,0 +1,109 @@
+{
+  "template": "app",
+  "imports": {
+    "Volo.Abp.LeptonXLiteTheme": {
+      "version": "5.1.0",
+      "isInstalled": true,
+      "creationTime": "03/14/2026 01:02:49 +00:00"
+    },
+    "Volo.Abp.Account": {
+      "version": "10.1.0",
+      "isInstalled": true,
+      "creationTime": "03/14/2026 01:02:49 +00:00"
+    },
+    "Volo.Abp.OpenIddict": {
+      "version": "10.1.0",
+      "isInstalled": true,
+      "creationTime": "03/14/2026 01:02:49 +00:00"
+    },
+    "Volo.Abp.Identity": {
+      "version": "10.1.0",
+      "isInstalled": true,
+      "creationTime": "03/14/2026 01:02:49 +00:00"
+    },
+    "Volo.Abp.TenantManagement": {
+      "version": "10.1.0",
+      "isInstalled": true,
+      "creationTime": "03/14/2026 01:02:49 +00:00"
+    },
+    "Volo.Abp.SettingManagement": {
+      "version": "10.1.0",
+      "isInstalled": true,
+      "creationTime": "03/14/2026 01:02:49 +00:00"
+    },
+    "Volo.Abp.PermissionManagement": {
+      "version": "10.1.0",
+      "isInstalled": true,
+      "creationTime": "03/14/2026 01:02:49 +00:00"
+    },
+    "Volo.Abp.FeatureManagement": {
+      "version": "10.1.0",
+      "isInstalled": true,
+      "creationTime": "03/14/2026 01:02:49 +00:00"
+    }
+  },
+  "folders": {
+    "items": {
+      "src": {},
+      "test": {}
+    }
+  },
+  "packages": {
+    "ToDoApp.Application": {
+      "path": "src/ToDoApp.Application/ToDoApp.Application.abppkg",
+      "folder": "src"
+    },
+    "ToDoApp.Application.Tests": {
+      "path": "test/ToDoApp.Application.Tests/ToDoApp.Application.Tests.abppkg",
+      "folder": "test"
+    },
+    "ToDoApp.Domain.Shared": {
+      "path": "src/ToDoApp.Domain.Shared/ToDoApp.Domain.Shared.abppkg",
+      "folder": "src"
+    },
+    "ToDoApp.Application.Contracts": {
+      "path": "src/ToDoApp.Application.Contracts/ToDoApp.Application.Contracts.abppkg",
+      "folder": "src"
+    },
+    "ToDoApp.HttpApi": {
+      "path": "src/ToDoApp.HttpApi/ToDoApp.HttpApi.abppkg",
+      "folder": "src"
+    },
+    "ToDoApp.HttpApi.Client": {
+      "path": "src/ToDoApp.HttpApi.Client/ToDoApp.HttpApi.Client.abppkg",
+      "folder": "src"
+    },
+    "ToDoApp.EntityFrameworkCore.Tests": {
+      "path": "test/ToDoApp.EntityFrameworkCore.Tests/ToDoApp.EntityFrameworkCore.Tests.abppkg",
+      "folder": "test"
+    },
+    "ToDoApp.EntityFrameworkCore": {
+      "path": "src/ToDoApp.EntityFrameworkCore/ToDoApp.EntityFrameworkCore.abppkg",
+      "folder": "src"
+    },
+    "ToDoApp.TestBase": {
+      "path": "test/ToDoApp.TestBase/ToDoApp.TestBase.abppkg",
+      "folder": "test"
+    },
+    "ToDoApp.Domain.Tests": {
+      "path": "test/ToDoApp.Domain.Tests/ToDoApp.Domain.Tests.abppkg",
+      "folder": "test"
+    },
+    "ToDoApp.HttpApi.Client.ConsoleTestApp": {
+      "path": "test/ToDoApp.HttpApi.Client.ConsoleTestApp/ToDoApp.HttpApi.Client.ConsoleTestApp.abppkg",
+      "folder": "test"
+    },
+    "ToDoApp.DbMigrator": {
+      "path": "src/ToDoApp.DbMigrator/ToDoApp.DbMigrator.abppkg",
+      "folder": "src"
+    },
+    "ToDoApp.HttpApi.Host": {
+      "path": "src/ToDoApp.HttpApi.Host/ToDoApp.HttpApi.Host.abppkg",
+      "folder": "src"
+    },
+    "ToDoApp.Domain": {
+      "path": "src/ToDoApp.Domain/ToDoApp.Domain.abppkg",
+      "folder": "src"
+    }
+  }
+}
